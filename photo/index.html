@@ -1,0 +1,1054 @@
+
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>我的相册 | 超级码里奥</title>
+    <link rel="icon" href="/img/author/RoundCornerHead.png" />
+    <meta name="description" content="描述123">
+
+    <link rel="canonical" href="https://o-a-p.github.io/photo/" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bulma/0.7.4/css/bulma.min.css">
+    
+    
+        <link rel="stylesheet" href="https://npm.elemecdn.com/lxgw-wenkai-screen-webfont/style.css" media="print" onload="this.media='all'">
+    
+        <link rel="stylesheet" href="https://cdnjs.loli.net/css2?family=Noto&#43;Serif&#43;SC:wght@400;500;700&amp;display=swap" media="print" onload="this.media='all'">
+    
+        <link rel="stylesheet" href="https://cdnjs.loli.net/css2?family=Noto&#43;Sans&#43;SC:wght@400;500;700&amp;display=swap" media="print" onload="this.media='all'">
+    
+    
+    <link rel="stylesheet" href="/scss/style.min.00dfc187b670a0876074e688cb92874bdc76780f7efe5dfc1fd044b21ab8aa48.css">
+
+    
+    
+    
+    <script defer src="/js/site.min.5e7b387404f22b68a9a187626bf06269f7d2014b162f5e0efb80b5959ac379dd.js"></script>
+
+    <meta property="og:title" content="我的相册" />
+<meta property="og:description" content="" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://o-a-p.github.io/photo/" /><meta property="article:section" content="" />
+
+<meta property="og:site_name" content="超级码里奥" />
+
+
+    <meta name="twitter:card" content="summary"/><meta name="twitter:title" content="我的相册"/>
+<meta name="twitter:description" content=""/>
+
+    
+    
+    
+
+    
+        <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.7/gsap.min.js"></script>
+    
+</head>
+<body class="dark-mode">
+        <script>
+            
+            try {
+                if (localStorage.getItem("theme") === "light") document.body.classList.remove("dark-mode");
+            } catch (error) {
+                
+            }
+        </script><nav class="navbar is-light" aria-label="主导航">
+    <div class="container">
+        <div class="navbar-brand">
+            <a href="/" title="首页" class="navbar-item">
+                <span class="logo">
+                    超级码里奥
+                </span>
+            </a>
+
+            
+            <button type="button" id="theme-toggle" class="theme-toggle" aria-label="切换主题">
+                <svg class="theme-icon" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                    aria-hidden="true">
+                    <path class="theme-icon__moon" fill="currentColor"
+                        d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                    <g class="theme-icon__sun">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </g>
+                </svg>
+            </button>
+            <button type="button" id="search-btn" aria-label="搜索文章" aria-controls="fastSearch" aria-expanded="false" aria-keyshortcuts="Alt+/">
+                <svg class="search-svg" aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.35-4.35"></path>
+                </svg>
+            </button>
+            <button type="button" class="navbar-burger" aria-label="导航菜单" aria-controls="site-menu" aria-expanded="false">
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+                <span aria-hidden="true"></span>
+            </button>
+        </div>
+        <div id="site-menu" class="navbar-menu">
+            <div class="navbar-start">
+                
+                    
+                    <a href="/about" class="navbar-item">About</a>
+                
+                    
+                    <a href="/post" class="navbar-item">Blog</a>
+                
+                    
+                    <a href="/categories" class="navbar-item">Categories</a>
+                
+                    
+                    <a href="/friends" class="navbar-item">Friends</a>
+                
+                    
+                    <a href="/photo" class="navbar-item" aria-current="page">Photo</a>
+                
+            </div>
+        </div>
+        <div id="fastSearch" role="search" hidden data-index="/index.json" data-fuse="/js/fuse.min.js">
+            <input id="searchInput" type="search" aria-label="搜索文章" placeholder="搜索文章…" autocomplete="off" aria-controls="searchResults">
+            <ul id="searchResults" aria-live="polite"></ul>
+        </div>
+    </div>
+</nav>
+<main>
+
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+        
+        
+        
+        
+        
+        
+        
+            
+            
+            
+            
+            
+            
+        
+        
+    
+
+    
+
+
+<div class="gallery-photos page" id="photo-gallery" data-no-page-transition></div>
+<div class="gallery-sentinel" id="photo-sentinel"></div>
+
+<script type="application/json" id="photo-data">
+"[{\"full\":\"/photos/2026-11-28 人才公园.jpg\",\"height\":600,\"name\":\"2026-11-28 人才公园.jpg\",\"preview\":\"/gallery/2026-11-28%20%E4%BA%BA%E6%89%8D%E5%85%AC%E5%9B%AD_hu0130d9d55e6c834550e1e93e24764381_0_7aec65a5c0e7e2469197c207f40bcc63.webp\",\"time\":\"2026-11-28\",\"title\":\"人才公园\",\"width\":800},{\"full\":\"/photos/2026-03-22 明孝陵.jpg\",\"height\":600,\"name\":\"2026-03-22 明孝陵.jpg\",\"preview\":\"/gallery/2026-03-22%20%E6%98%8E%E5%AD%9D%E9%99%B5_hu275fcdaf8ae40f286553a255b7936ee6_0_026537cc90fd2f2c042a1e134fca97dc.webp\",\"time\":\"2026-03-22\",\"title\":\"明孝陵\",\"width\":800},{\"full\":\"/photos/2026-03-22 南京博物院雕塑.jpg\",\"height\":1067,\"name\":\"2026-03-22 南京博物院雕塑.jpg\",\"preview\":\"/gallery/2026-03-22%20%E5%8D%97%E4%BA%AC%E5%8D%9A%E7%89%A9%E9%99%A2%E9%9B%95%E5%A1%91_hubcdb6b28104e557340d4f79749739b00_0_680734a6e6e899e35ee94af73f294ea1.webp\",\"time\":\"2026-03-22\",\"title\":\"南京博物院雕塑\",\"width\":800},{\"full\":\"/photos/2025-12-27 苗钟径.jpg\",\"height\":1067,\"name\":\"2025-12-27 苗钟径.jpg\",\"preview\":\"/gallery/2025-12-27%20%E8%8B%97%E9%92%9F%E5%BE%84_hu2c1d144e1e98092c0ada51302b6d1013_0_df6b9dab37c53259af44a863500581cf.webp\",\"time\":\"2025-12-27\",\"title\":\"苗钟径\",\"width\":800},{\"full\":\"/photos/2025-11-16 海口不知名景点.jpg\",\"height\":600,\"name\":\"2025-11-16 海口不知名景点.jpg\",\"preview\":\"/gallery/2025-11-16%20%E6%B5%B7%E5%8F%A3%E4%B8%8D%E7%9F%A5%E5%90%8D%E6%99%AF%E7%82%B9_hu8fa79450078fa51b5aea72f115e4b8d5_0_3838790dd9410f6a6b37f7dcebfbd227.webp\",\"time\":\"2025-11-16\",\"title\":\"海口不知名景点\",\"width\":800},{\"full\":\"/photos/2025-11-15 恶魔果实.jpg\",\"height\":600,\"name\":\"2025-11-15 恶魔果实.jpg\",\"preview\":\"/gallery/2025-11-15%20%E6%81%B6%E9%AD%94%E6%9E%9C%E5%AE%9E_hu21d8762517ff08a63904388791e34ec8_0_de72876ac25fc137acfb975fc0accaf4.webp\",\"time\":\"2025-11-15\",\"title\":\"恶魔果实\",\"width\":800},{\"full\":\"/photos/2025-10-02 中山公园.jpg\",\"height\":1067,\"name\":\"2025-10-02 中山公园.jpg\",\"preview\":\"/gallery/2025-10-02%20%E4%B8%AD%E5%B1%B1%E5%85%AC%E5%9B%AD_hufa3e0debd0c55be0017a7ecb642a9823_0_36173ffd8d040e071c9b841fa9ef02b1.webp\",\"time\":\"2025-10-02\",\"title\":\"中山公园\",\"width\":800},{\"full\":\"/photos/2025-06-19 马来西亚海边.jpeg\",\"height\":600,\"name\":\"2025-06-19 马来西亚海边.jpeg\",\"preview\":\"/gallery/2025-06-19%20%E9%A9%AC%E6%9D%A5%E8%A5%BF%E4%BA%9A%E6%B5%B7%E8%BE%B9_hue5bd6b0eed5aa07ffdb77616647cfb38_0_209bfb770194a0bba6eec1c0b83561da.webp\",\"time\":\"2025-06-19\",\"title\":\"马来西亚海边\",\"width\":800},{\"full\":\"/photos/2025-05-17 snake.jpg\",\"height\":1067,\"name\":\"2025-05-17 snake.jpg\",\"preview\":\"/gallery/2025-05-17%20snake_hu635e7095b15678f4f21ba2cb23b0267a_0_211460cd435bf09d0beeab8194f73e2f.webp\",\"time\":\"2025-05-17\",\"title\":\"snake\",\"width\":800},{\"full\":\"/photos/2025-01-11 花.jpg\",\"height\":600,\"name\":\"2025-01-11 花.jpg\",\"preview\":\"/gallery/2025-01-11%20%E8%8A%B1_hu1ea3b4626ef45d0c80cadd258aa1b7b1_0_cb1f60b5c86d170c33c96fa0104ca921.webp\",\"time\":\"2025-01-11\",\"title\":\"花\",\"width\":800},{\"full\":\"/photos/2024-11-30 柴.jpg\",\"height\":1067,\"name\":\"2024-11-30 柴.jpg\",\"preview\":\"/gallery/2024-11-30%20%E6%9F%B4_hucb78929978b1b215990c3847a666cf1c_0_6bcc62726f9aced464d7f8d3c8961d0f.webp\",\"time\":\"2024-11-30\",\"title\":\"柴\",\"width\":800},{\"full\":\"/photos/2024-11-03 青岛教堂.jpg\",\"height\":1067,\"name\":\"2024-11-03 青岛教堂.jpg\",\"preview\":\"/gallery/2024-11-03%20%E9%9D%92%E5%B2%9B%E6%95%99%E5%A0%82_huc1310c134b41517782c9a429e7215841_0_85dbcea6921a0bc5d405bc3a36aeea57.webp\",\"time\":\"2024-11-03\",\"title\":\"青岛教堂\",\"width\":800},{\"full\":\"/photos/2024-11-03 青岛不知名建筑.jpg\",\"height\":1067,\"name\":\"2024-11-03 青岛不知名建筑.jpg\",\"preview\":\"/gallery/2024-11-03%20%E9%9D%92%E5%B2%9B%E4%B8%8D%E7%9F%A5%E5%90%8D%E5%BB%BA%E7%AD%91_hu4a20647dcbab4e9f7e8a7d6baee14045_0_8a40d329a9ea7a7298acacc447a14cc2.webp\",\"time\":\"2024-11-03\",\"title\":\"青岛不知名建筑\",\"width\":800},{\"full\":\"/photos/2024-11-03 信号山公园日落.jpg\",\"height\":600,\"name\":\"2024-11-03 信号山公园日落.jpg\",\"preview\":\"/gallery/2024-11-03%20%E4%BF%A1%E5%8F%B7%E5%B1%B1%E5%85%AC%E5%9B%AD%E6%97%A5%E8%90%BD_huf6839401bff8a4313c1df1983478c44b_0_b69bc6fa0788f8bb25ccc8a40806fdad.webp\",\"time\":\"2024-11-03\",\"title\":\"信号山公园日落\",\"width\":800},{\"full\":\"/photos/2024-11-02 台东.jpg\",\"height\":600,\"name\":\"2024-11-02 台东.jpg\",\"preview\":\"/gallery/2024-11-02%20%E5%8F%B0%E4%B8%9C_huc57ef98bc829966b498ce37a97138119_0_6a6a29c9ee6b12bd2b42a44c979f907a.webp\",\"time\":\"2024-11-02\",\"title\":\"台东\",\"width\":800},{\"full\":\"/photos/2024-09-27 烈火烧烤.jpg\",\"height\":1067,\"name\":\"2024-09-27 烈火烧烤.jpg\",\"preview\":\"/gallery/2024-09-27%20%E7%83%88%E7%81%AB%E7%83%A7%E7%83%A4_hu56fd5edf46c61ce8ed34cbc5c5d95902_0_4eb8d52da8e90e276afaab06d259147b.webp\",\"time\":\"2024-09-27\",\"title\":\"烈火烧烤\",\"width\":800},{\"full\":\"/photos/2024-08-11 深圳人才公园.jpg\",\"height\":450,\"name\":\"2024-08-11 深圳人才公园.jpg\",\"preview\":\"/gallery/2024-08-11%20%E6%B7%B1%E5%9C%B3%E4%BA%BA%E6%89%8D%E5%85%AC%E5%9B%AD_huc6f387bca0924212eb9f1251dc33c8db_0_e0fd31e458365f5adb20877ddc0ae1c4.webp\",\"time\":\"2024-08-11\",\"title\":\"深圳人才公园\",\"width\":800},{\"full\":\"/photos/2024-08-11 春笋大厦与飞机.jpg\",\"height\":600,\"name\":\"2024-08-11 春笋大厦与飞机.jpg\",\"preview\":\"/gallery/2024-08-11%20%E6%98%A5%E7%AC%8B%E5%A4%A7%E5%8E%A6%E4%B8%8E%E9%A3%9E%E6%9C%BA_hu9f1790b1d052e545b86789a6a4f1aa53_0_6a05820d425937b99a35ad87a4cc3e6f.webp\",\"time\":\"2024-08-11\",\"title\":\"春笋大厦与飞机\",\"width\":800},{\"full\":\"/photos/2024-08-11 2024Robomaster总决赛.jpg\",\"height\":600,\"name\":\"2024-08-11 2024Robomaster总决赛.jpg\",\"preview\":\"/gallery/2024-08-11%202024Robomaster%E6%80%BB%E5%86%B3%E8%B5%9B_hu38a5f8f4ba8a4838260141ed5d0a51e4_0_57e035a8720e8d66ef8d087413d60f03.webp\",\"time\":\"2024-08-11\",\"title\":\"Robomaster总决赛\",\"width\":800},{\"full\":\"/photos/2024-08-04 江西美术馆不知名艺术品.jpg\",\"height\":1067,\"name\":\"2024-08-04 江西美术馆不知名艺术品.jpg\",\"preview\":\"/gallery/2024-08-04%20%E6%B1%9F%E8%A5%BF%E7%BE%8E%E6%9C%AF%E9%A6%86%E4%B8%8D%E7%9F%A5%E5%90%8D%E8%89%BA%E6%9C%AF%E5%93%81_hu03da6a7a636626abe8730746cfaed3ae_0_5fd06968ba699725a877f1c03c269d86.webp\",\"time\":\"2024-08-04\",\"title\":\"江西美术馆不知名艺术品\",\"width\":800},{\"full\":\"/photos/2024-07-21 山姆多肉乐高.jpg\",\"height\":600,\"name\":\"2024-07-21 山姆多肉乐高.jpg\",\"preview\":\"/gallery/2024-07-21%20%E5%B1%B1%E5%A7%86%E5%A4%9A%E8%82%89%E4%B9%90%E9%AB%98_hu139ea3ad58c33e00c51306365c3cdf04_0_1460b7c5b3de3a48b2729b223b81bff4.webp\",\"time\":\"2024-07-21\",\"title\":\"山姆多肉乐高\",\"width\":800},{\"full\":\"/photos/2024-07-12 二八大杠烧烤.jpg\",\"height\":1067,\"name\":\"2024-07-12 二八大杠烧烤.jpg\",\"preview\":\"/gallery/2024-07-12%20%E4%BA%8C%E5%85%AB%E5%A4%A7%E6%9D%A0%E7%83%A7%E7%83%A4_hu3b89a8126bb35c40bad90e88fe9ac967_0_9d7bab6ef58599db88c09ccbcc5182eb.webp\",\"time\":\"2024-07-12\",\"title\":\"二八大杠烧烤\",\"width\":800},{\"full\":\"/photos/2024-05-08 宜家鲨鱼.jpg\",\"height\":1067,\"name\":\"2024-05-08 宜家鲨鱼.jpg\",\"preview\":\"/gallery/2024-05-08%20%E5%AE%9C%E5%AE%B6%E9%B2%A8%E9%B1%BC_hu2b3ef5e146f53703a7feff93086b3396_0_cf8140e145fa50ff5754ec41e678f958.webp\",\"time\":\"2024-05-08\",\"title\":\"宜家鲨鱼\",\"width\":800},{\"full\":\"/photos/2024-05-07 深圳当代艺术与城市规划馆.jpg\",\"height\":1067,\"name\":\"2024-05-07 深圳当代艺术与城市规划馆.jpg\",\"preview\":\"/gallery/2024-05-07%20%E6%B7%B1%E5%9C%B3%E5%BD%93%E4%BB%A3%E8%89%BA%E6%9C%AF%E4%B8%8E%E5%9F%8E%E5%B8%82%E8%A7%84%E5%88%92%E9%A6%86_hub7c17e53b2e575fa42d0bdc99b479e75_0_f63b7495245e7a154b5069dfffb259d5.webp\",\"time\":\"2024-05-07\",\"title\":\"深圳当代艺术与城市规划馆\",\"width\":800},{\"full\":\"/photos/2024-05-07 如图.jpg\",\"height\":600,\"name\":\"2024-05-07 如图.jpg\",\"preview\":\"/gallery/2024-05-07%20%E5%A6%82%E5%9B%BE_hudfd4df9ec73ed09a30fbc9161d46a0ba_0_d2f9cb0c908a6e8e90ee2efdabe371ad.webp\",\"time\":\"2024-05-07\",\"title\":\"如图\",\"width\":800},{\"full\":\"/photos/2024-05-06 宜家中指.jpg\",\"height\":1067,\"name\":\"2024-05-06 宜家中指.jpg\",\"preview\":\"/gallery/2024-05-06%20%E5%AE%9C%E5%AE%B6%E4%B8%AD%E6%8C%87_hu062bfd07c31d305863017de8c133424d_0_f3fd90855e1c4b06b6861396d8874e61.webp\",\"time\":\"2024-05-06\",\"title\":\"宜家中指\",\"width\":800},{\"full\":\"/photos/2024-05-06 大芬油画村赵小勇工作室.jpg\",\"height\":1067,\"name\":\"2024-05-06 大芬油画村赵小勇工作室.jpg\",\"preview\":\"/gallery/2024-05-06%20%E5%A4%A7%E8%8A%AC%E6%B2%B9%E7%94%BB%E6%9D%91%E8%B5%B5%E5%B0%8F%E5%8B%87%E5%B7%A5%E4%BD%9C%E5%AE%A4_hufc19247a2423be93e4015b03b9a74845_0_86ddc26347a4d1dd88fac3a3facad637.webp\",\"time\":\"2024-05-06\",\"title\":\"大芬油画村赵小勇工作室\",\"width\":800},{\"full\":\"/photos/2024-04-26 学院门口狸花骚猫.jpg\",\"height\":1067,\"name\":\"2024-04-26 学院门口狸花骚猫.jpg\",\"preview\":\"/gallery/2024-04-26%20%E5%AD%A6%E9%99%A2%E9%97%A8%E5%8F%A3%E7%8B%B8%E8%8A%B1%E9%AA%9A%E7%8C%AB_hub15dfd83a2df7bf9e94638100648d8a2_0_baf53ef59ad4991dae0c526648e09812.webp\",\"time\":\"2024-04-26\",\"title\":\"学院门口狸花骚猫\",\"width\":800},{\"full\":\"/photos/2023-12-08 黄鹤楼.jpg\",\"height\":1067,\"name\":\"2023-12-08 黄鹤楼.jpg\",\"preview\":\"/gallery/2023-12-08%20%E9%BB%84%E9%B9%A4%E6%A5%BC_hub371ed2bd421533ca00c5e638fe7d063_0_a6e0fa01afe11b2acdb36f6bd5785db6.webp\",\"time\":\"2023-12-08\",\"title\":\"黄鹤楼\",\"width\":800},{\"full\":\"/photos/2023-12-07 宝通寺.jpg\",\"height\":1067,\"name\":\"2023-12-07 宝通寺.jpg\",\"preview\":\"/gallery/2023-12-07%20%E5%AE%9D%E9%80%9A%E5%AF%BA_hue169b9903075ae3896261528ceee7fc3_0_569f33edfaad49a0515222e071638c75.webp\",\"time\":\"2023-12-07\",\"title\":\"宝通寺\",\"width\":800},{\"full\":\"/photos/2023-10-29 江汉路中国黄金.jpg\",\"height\":1067,\"name\":\"2023-10-29 江汉路中国黄金.jpg\",\"preview\":\"/gallery/2023-10-29%20%E6%B1%9F%E6%B1%89%E8%B7%AF%E4%B8%AD%E5%9B%BD%E9%BB%84%E9%87%91_hu93e9f2b986edce5616141aedaee1d06c_0_2ada837a39bb60cd07040af7bda839c4.webp\",\"time\":\"2023-10-29\",\"title\":\"江汉路中国黄金\",\"width\":800},{\"full\":\"/photos/2023-10-15 武汉不知名山盘山公路.jpg\",\"height\":1067,\"name\":\"2023-10-15 武汉不知名山盘山公路.jpg\",\"preview\":\"/gallery/2023-10-15%20%E6%AD%A6%E6%B1%89%E4%B8%8D%E7%9F%A5%E5%90%8D%E5%B1%B1%E7%9B%98%E5%B1%B1%E5%85%AC%E8%B7%AF_hu90421ecfa48e714573c96b4550aa305d_0_74dc202f3a35f98b493559a4c1e29b5b.webp\",\"time\":\"2023-10-15\",\"title\":\"武汉不知名山盘山公路\",\"width\":800},{\"full\":\"/photos/2023-08-24 神农架回家公寓不知名小河.jpg\",\"height\":600,\"name\":\"2023-08-24 神农架回家公寓不知名小河.jpg\",\"preview\":\"/gallery/2023-08-24%20%E7%A5%9E%E5%86%9C%E6%9E%B6%E5%9B%9E%E5%AE%B6%E5%85%AC%E5%AF%93%E4%B8%8D%E7%9F%A5%E5%90%8D%E5%B0%8F%E6%B2%B3_hu807659853e7d771516b2dd74595a031e_0_d1a4ede514a5dad96889bed86eaa20e8.webp\",\"time\":\"2023-08-24\",\"title\":\"神农架回家公寓不知名小河\",\"width\":800},{\"full\":\"/photos/2023-04-29 橘桑在信息楼.jpg\",\"height\":1067,\"name\":\"2023-04-29 橘桑在信息楼.jpg\",\"preview\":\"/gallery/2023-04-29%20%E6%A9%98%E6%A1%91%E5%9C%A8%E4%BF%A1%E6%81%AF%E6%A5%BC_hue4b17cf112ed51d3469a4ee03ad24623_0_a0536975bedae153dd824bacbb5c0794.webp\",\"time\":\"2023-04-29\",\"title\":\"橘桑在信息楼\",\"width\":800},{\"full\":\"/photos/2023-04-01 长春观内一角.jpg\",\"height\":1067,\"name\":\"2023-04-01 长春观内一角.jpg\",\"preview\":\"/gallery/2023-04-01%20%E9%95%BF%E6%98%A5%E8%A7%82%E5%86%85%E4%B8%80%E8%A7%92_hu166352fe8a8e9e29bb4fd1a1656c13ab_0_dd239f8dbf5c9fe317d50f44f7ef36c6.webp\",\"time\":\"2023-04-01\",\"title\":\"长春观内一角\",\"width\":800},{\"full\":\"/photos/2023-04-01 长春观.jpg\",\"height\":600,\"name\":\"2023-04-01 长春观.jpg\",\"preview\":\"/gallery/2023-04-01%20%E9%95%BF%E6%98%A5%E8%A7%82_hu6184c9e8298fa32117807e2a5819c6cd_0_77c4366e05582d111e96dd060dd9a480.webp\",\"time\":\"2023-04-01\",\"title\":\"长春观\",\"width\":800},{\"full\":\"/photos/2023-03-25 东湖奇妙夜.jpg\",\"height\":600,\"name\":\"2023-03-25 东湖奇妙夜.jpg\",\"preview\":\"/gallery/2023-03-25%20%E4%B8%9C%E6%B9%96%E5%A5%87%E5%A6%99%E5%A4%9C_hu840e50ba345b9c79fe41af8a9a1fe9c8_0_0d61ee81bdc9c70e47ccfe60ace234f8.webp\",\"time\":\"2023-03-25\",\"title\":\"东湖奇妙夜\",\"width\":800},{\"full\":\"/photos/2023-03-25 东湖丑东西.jpg\",\"height\":1067,\"name\":\"2023-03-25 东湖丑东西.jpg\",\"preview\":\"/gallery/2023-03-25%20%E4%B8%9C%E6%B9%96%E4%B8%91%E4%B8%9C%E8%A5%BF_hue6d1bfd3725d8267cd892782b18f0dc2_0_e37d6dcfb5b1040488b4ffae4f6c8e49.webp\",\"time\":\"2023-03-25\",\"title\":\"东湖丑东西\",\"width\":800},{\"full\":\"/photos/2023-03-10 湖北省博物馆.jpg\",\"height\":1067,\"name\":\"2023-03-10 湖北省博物馆.jpg\",\"preview\":\"/gallery/2023-03-10%20%E6%B9%96%E5%8C%97%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86_huf459ccb852d271e146f02bc7fbe4a0f2_0_88b6d2b9ad2aa3791e4669fded46a7b7.webp\",\"time\":\"2023-03-10\",\"title\":\"湖北省博物馆\",\"width\":800}]"
+</script>
+
+<style>
+.gallery-photos{margin-left:calc(50% - 50vw);width:100vw;}
+.gallery-photo{box-sizing:border-box;width:25%;position: relative;visibility: hidden;opacity: 0;transform: translateY(16px) scale(0.985);overflow: hidden;transition: opacity .35s ease-out, transform .45s ease-out;}
+.gallery-photo.visible{visibility: visible;opacity: 1;transform: translateY(0) scale(1);}
+.gallery-photo a{display:block;}
+.gallery-photo img{width:100%;height:auto;box-sizing:border-box;display: block;width:100%;border-radius:0;padding:4px;cursor: pointer;transition: all .4s ease-in-out;}
+.gallery-photo span.photo-title,.gallery-photo span.photo-time{pointer-events:none;background: rgba(0, 0, 0, 0.3);padding:0px 8px;font-size:0.9rem;color: #fff;display:block;}
+.gallery-photo span.photo-title{position:absolute;bottom:4px;left:4px;}
+.gallery-photo span.photo-time{position:absolute;top:4px;left:4px;font-size:0.8rem;}
+.gallery-photo:hover span.photo-title{display:block;}
+.gallery-photo:hover img{transform: scale(1.1);}
+.gallery-sentinel{height:0;margin:0 0 0 calc(50% - 50vw);overflow:hidden;padding:0;width:100vw;}
+@media screen and (max-width: 1280px) {
+	.gallery-photo{width:33.333333%;}
+}
+@media screen and (max-width: 860px) {
+	.gallery-photo{width:50%;}
+}
+@media (max-width: 683px){
+	.photo-time{display: none;}
+}
+</style>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const hasGsap = typeof window.gsap !== "undefined";
+  const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const dataEl = document.getElementById('photo-data');
+  const galleryEl = document.getElementById('photo-gallery');
+  const sentinelEl = document.getElementById('photo-sentinel');
+  let photos = [];
+  if (dataEl) {
+    try {
+      const raw = dataEl.textContent || '[]';
+      photos = JSON.parse(raw);
+      
+      if (typeof photos === 'string') {
+        photos = JSON.parse(photos);
+      }
+    } catch (err) {
+      console.error('Failed to parse photo data', err);
+    }
+  }
+  const BATCH_SIZE = 12;
+  let cursor = 0;
+  let hasUserScrolled = false;
+  let lastRenderScrollY = 0;
+
+  window.addEventListener('scroll', () => {
+    hasUserScrolled = true;
+  }, { passive: true });
+
+  const createPhotoItem = (photo) => {
+    if (!photo) return null;
+    const filename = photo.name || photo.Name || photo.filename || photo.file || photo;
+    if (!filename || typeof filename !== 'string') return null;
+    const titleText = photo.title || photo.Title || '';
+    const timeText = photo.time || photo.Time || '';
+    const wrapper = document.createElement('div');
+    wrapper.className = 'gallery-photo';
+
+    
+    const link = document.createElement("a");
+    link.href = photo.full;
+    const img = document.createElement("img");
+    img.className = 'photo-img lazy';
+    img.dataset.src = photo.preview;
+    if (photo.width && photo.height) {
+      img.width = photo.width;
+      img.height = photo.height;
+    }
+    img.setAttribute('alt', filename);
+    img.setAttribute('decoding', 'async');
+    img.setAttribute('loading', 'lazy');
+    link.appendChild(img);
+    wrapper.appendChild(link);
+
+    const title = document.createElement('span');
+    title.className = 'photo-title';
+    title.textContent = titleText || filename;
+    wrapper.appendChild(title);
+
+    const time = document.createElement('span');
+    time.className = 'photo-time';
+    time.textContent = timeText;
+    wrapper.appendChild(time);
+
+    return wrapper;
+  };
+
+  const revealPhotoItem = (wrapper, delay = 0) => {
+    if (!wrapper || wrapper.dataset.revealed === "1") return;
+    wrapper.dataset.revealed = "1";
+    wrapper.classList.add("visible");
+    if (hasGsap && !prefersReducedMotion) {
+      window.gsap.fromTo(wrapper,
+        { autoAlpha: 0, y: 18, scale: 0.985 },
+        { autoAlpha: 1, y: 0, scale: 1, duration: 0.62, ease: "power3.out", overwrite: true, delay: delay }
+      );
+    }
+  };
+
+  const renderBatch = () => {
+    if (!galleryEl || cursor >= photos.length) return;
+    const end = Math.min(cursor + BATCH_SIZE, photos.length);
+    for (let i = cursor; i < end; i += 1) {
+      const item = createPhotoItem(photos[i]);
+      if (item) galleryEl.appendChild(item);
+    }
+    console.log(`[photo] rendered ${end - cursor} items (total: ${end}/${photos.length})`);
+    cursor = end;
+    observeLazyImages();
+    waterfall('.gallery-photos');
+  };
+
+  let imageObserver = null;
+  const observeLazyImages = () => {
+    const lazyImages = galleryEl.querySelectorAll('img.lazy');
+    if (!('IntersectionObserver' in window)) {
+      lazyImages.forEach(img => {
+        const wrapper = img.closest(".gallery-photo");
+        const onImageReady = () => {
+          img.classList.remove('lazy');
+          revealPhotoItem(wrapper);
+          waterfall('.gallery-photos');
+        };
+        img.src = img.getAttribute('data-src');
+        if (img.complete) {
+          onImageReady();
+        } else {
+          img.onload = onImageReady;
+          img.onerror = onImageReady;
+        }
+      });
+      return;
+    }
+    if (!imageObserver) {
+      imageObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const img = entry.target;
+            const wrapper = img.closest(".gallery-photo");
+            const onImageReady = () => {
+              img.classList.remove('lazy');
+              revealPhotoItem(wrapper);
+              waterfall('.gallery-photos');
+              console.log('[photo] loaded', img.getAttribute('data-src'));
+            };
+            img.src = img.getAttribute('data-src');
+            if (img.complete) {
+              onImageReady();
+            } else {
+              img.onload = onImageReady;
+              img.onerror = onImageReady;
+            }
+            observer.unobserve(img);
+          }
+        });
+      }, { rootMargin: '200px 0px' });
+    }
+    lazyImages.forEach(img => imageObserver.observe(img));
+  };
+
+  const canPaginate = 'IntersectionObserver' in window && sentinelEl;
+    if (canPaginate) {
+      const batchObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const scrolledEnough = window.scrollY - lastRenderScrollY > 200;
+            if (hasUserScrolled && scrolledEnough) {
+              lastRenderScrollY = window.scrollY;
+              renderBatch();
+            }
+          }
+        });
+      }, { rootMargin: '200px 0px' });
+      batchObserver.observe(sentinelEl);
+      lastRenderScrollY = window.scrollY;
+      renderBatch();
+    } else {
+    renderBatch();
+    while (cursor < photos.length) renderBatch();
+  }
+
+  
+  window.addEventListener('resize', () => {
+    waterfall('.gallery-photos');
+  });
+});
+</script>
+
+<script src="/vendor/immmmm/waterfall.min.js"></script>
+<script src="/vendor/immmmm/imgStatus.min.js"></script>
+<script src="/vendor/immmmm/view-image.js"></script>
+<script src="/vendor/immmmm/lately.min.js"></script>
+<script>
+  window.Lately && Lately.init({ target: '.photo-time' });
+  window.ViewImage && ViewImage.init('.gallery-photo a');
+</script>
+
+        </main>
+        <div id="card-transition-overlay" class="card-transition-overlay"></div><footer class="footer">
+    <div class="content has-text-centered">
+        
+            <span>&copy; 2026 <a href="https://o-a-p.github.io/">超级码里奥</a></span>
+        
+        <span>
+            Powered by <a href="https://gohugo.io/" target="_blank" rel="noopener">Hugo</a> &amp;
+            <a href="https://github.com/hotjuicew/hugo-JuiceBar" target="_blank" rel="noopener">JuiceBar</a>
+            modified by <a href="https://github.com/O-A-P/O-A-P.github.io" target="_blank" rel="noopener">O-A-P</a>
+        </span>
+    </div>
+</footer>
+
+
+</body>
+</html>
